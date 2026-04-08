@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="GA Personal - Treinamento de Elite. Conquiste resultados estéticos reais com acompanhamento profissional e metodologia focada em performance.">
+    <meta property="og:title" content="GA Personal | Gabriel Augusto - Treinamento de Elite">
+    <meta property="og:description" content="Pare de treinar às cegas. Resultados reais com profissionalismo.">
+    <meta property="og:type" content="website">
+    <link rel="stylesheet" href="./style.css">
+    <title>GA Personal | Gabriel Augusto - Treinamento de Elite</title>
+    
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ProfessionalService",
+      "name": "GA Personal | Gabriel Augusto",
+      "telephone": "+5583982088607",
+      "address": { "@type": "PostalAddress", "addressLocality": "Campina Grande - PB", "addressRegion": "CE", "addressCountry": "BR" },
+      "sameAs": ["https://instagram.com/Gabriel.augusto.personal"]
+    }
+    </script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800;900&family=Open+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    
+</head>
+<body class="overflow-x-hidden">
+
+    <header id="ga-header">
+        <nav>
+            <a href="#home" class="ga-logo">
+                <img src="./assets/img/ga_logo.png" alt="GA Personal" class="ga-logo-img">
+            </a>
+            <div class="header-nav-links">
+                <a href="#home" class="header-nav-link">Home</a>
+                <a href="#sobre" class="header-nav-link">Sobre</a>
+                <a href="#servicos" class="header-nav-link">Serviços</a>
+                <a href="#faq" class="header-nav-link">FAQ</a>
+            </div>
+            <div class="header-actions">
+                <a href="https://wa.me/5583982088607" class="btn-header-filled">QUERO SER ALUNO(A)</a>
+            </div>
+            <button class="header-hamburger" id="hamburger-btn" aria-expanded="false" aria-controls="mobile-overlay" aria-label="Abrir menu">
+                <svg class="menu-icon" id="menu-icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/>
+                </svg>
+            </button>
+        </nav>
+    </header>
+
+    <div id="mobile-overlay" role="dialog" aria-label="Menu de navegação">
+        <div class="mobile-overlay-links">
+            <a href="#home" class="mobile-overlay-link">Home</a>
+            <a href="#sobre" class="mobile-overlay-link">Sobre</a>
+            <a href="#servicos" class="mobile-overlay-link">Planos</a>
+            <a href="#faq" class="mobile-overlay-link">FAQ</a>
+        </div>
+        <div class="mobile-overlay-actions">
+            <a href="https://wa.me/5583982088607" class="mobile-btn-filled">QUERO SER ALUNO(A)</a>
+        </div>
+    </div>
+
+    <!-- HERO -->
+    <section id="home" class="relative min-h-screen flex items-center overflow-hidden" style="background: var(--bg-deep); padding-top: 80px;">
+        <div class="hero-dotgrid"></div>
+        <div class="hero-grain"></div>
+        <div class="hero-blob-1"></div>
+        <div class="hero-blob-2"></div>
+        <div style="position:absolute; top:80px; left:0; right:0; height:1px; background: linear-gradient(to right, transparent 0%, rgba(191,149,63,0.2) 30%, rgba(191,149,63,0.4) 50%, rgba(191,149,63,0.2) 70%, transparent 100%); z-index:5; pointer-events:none;"></div>
+
+        <div class="container mx-auto px-6 md:px-8 lg:px-12 relative z-10 py-16 md:py-0" style="max-width: 1200px;">
+            <div class="grid md:grid-cols-2 gap-12 lg:gap-20 items-center md:items-stretch min-h-[calc(100vh-80px)]">
+                <div class="flex flex-col justify-center gap-6 md:gap-7 relative">
+                    <span class="hero-vertical-label">GA PERSONAL © 2026</span>
+                    <div class="reveal reveal-d1">
+                        <p class="hero-headline-upper font-montserrat text-left" aria-hidden="true">PARE DE</p>
+                        <h1 class="font-montserrat text-left" style="line-height:0.88; letter-spacing:-0.04em;">
+                            <span class="text-gold-premium" style="font-size: clamp(4rem,8vw,6.5rem); font-weight:900; display:block;">TREINAR</span>
+                            <span class="text-gold-premium" style="font-size: clamp(4rem,8vw,6.5rem); font-weight:900; display:block;">ÀS CEGAS</span>
+                        </h1>
+                    </div>
+                    <div class="reveal reveal-d2">
+                        <div style="display:flex; align-items:center; gap:12px; margin-bottom:12px; justify-content: flex-start;">
+                            <div style="width:40px; height:1px; background:linear-gradient(to right, var(--gold-primary), transparent);"></div>
+                            <span style="font-family:'Montserrat',sans-serif; font-size:0.65rem; font-weight:700; letter-spacing:0.2em; text-transform:uppercase; color:rgba(191,149,63,0.6);">TREINAMENTO DE ELITE</span>
+                        </div>
+                        <p class="hero-body text-left">
+                            O problema não é a sua dedicação, é a estratégia. Descubra a metodologia que construiu
+                            <strong>massa muscular real</strong> e tirou centenas de alunos da <strong>estagnação</strong>.
+                        </p>
+                    </div>
+                    <div class="reveal reveal-d3" style="display:flex; flex-wrap:wrap; gap:12px; align-items:center; justify-content: flex-start;">
+                        <a href="#pre-avaliacao" class="btn-hero-primary">
+                            QUERO MINHA ESTRATÉGIA
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                        </a>
+                        <a href="#servicos" class="btn-hero-secondary">
+                            Ver planos
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 9l-7 7-7-7"/></svg>
+                        </a>
+                    </div>
+                    <div class="reveal reveal-d4" style="display:flex; align-items:center; gap:24px; flex-wrap:wrap; padding-top:8px; justify-content: flex-start;">
+                        <div class="stat-item" style="align-items: flex-start; text-align: left;">
+                            <div class="stat-number">+100<span>.</span></div>
+                            <div class="stat-label">Alunos transformados</div>
+                        </div>
+                        <div class="stat-divider"></div>
+                        <div class="stat-item" style="align-items: flex-start; text-align: left;">
+                            <div class="stat-number">100<span>%</span></div>
+                            <div class="stat-label">Metodologia científica</div>
+                        </div>
+                        <div class="stat-divider"></div>
+                        <div class="stat-item" style="align-items: flex-start; text-align: left;">
+                            <div class="stat-number">4<span>–</span>6</div>
+                            <div class="stat-label">Semanas p/ 1° resultado</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hero-image-frame relative flex justify-center items-end" style="height: calc(100vh - 80px); max-height: 90vh;">
+                    <div class="metric-card metric-card-left">
+                        <div class="metric-val">+<span>25</span></div>
+                        <div class="metric-tag">Alunos ativos</div>
+                    </div>
+                    <div class="metric-card metric-card-top">
+                        <div class="metric-val"><span>#</span>1</div>
+                        <div class="metric-tag">Personal Gabriel</div>
+                    </div>
+                    <div class="frame-corner-tl"></div>
+                    <div class="hero-image-inner">
+                        <img src="./assets/img/gabriel_foto.png" alt="Gabriel Augusto Personal Trainer" loading="eager" class="hero-img">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SOBRE -->
+    <section id="sobre" class="relative px-4 md:px-6 bg-white text-black fade-in overflow-hidden">
+        <div class="grid-bg-overlay" id="grid-sobre"></div>
+        <div class="container mx-auto pt-12 pb-24 md:pt-20 md:pb-32 relative z-10">
+            <div class="flex justify-center">
+                <div class="space-y-6 max-w-2xl text-center">
+                    <h2 class="text-3xl md:text-5xl font-montserrat font-black leading-tight">Descubra o método por trás de centenas de <span class="text-accent font-black" style="-webkit-text-fill-color:transparent; background: linear-gradient(90deg, #bf953f 0%, #b38728 50%, #bf953f 100%); background-size:200% auto; -webkit-background-clip:text; background-clip:text; animation: shine-gold 5s linear infinite; display:inline-block;">transformações reais</span>.</h2>
+                    <p class="text-lg text-gray-700 leading-relaxed">O Gabriel Augusto não apenas prescreve treinos, ele desenha estratégias exclusivas. Sua metodologia une o mais rigoroso embasamento científico à prática diária do que realmente funciona na construção de um físico de excelência.</p>
+                    <p class="text-lg text-gray-700 leading-relaxed">Aqui, você não é apenas mais um aluno. Você é um projeto único. Tenha um acompanhamento lado a lado, garantindo que cada minuto do seu esforço se traduza nos resultados que você sempre buscou.</p>
+                    <a href="#pre-avaliacao" class="btn-cta inline-block text-base font-bold py-4 px-10 rounded-xl uppercase mt-6">Quero Transformar Meu Corpo</a>
+                </div>
+            </div>
+        </div>
+        <div class="brush-divider brush-divider-bottom">
+            <svg class="brush-svg" viewBox="0 0 1200 100" preserveAspectRatio="none"><path d="M0,50 Q300,0 600,50 T1200,50 L1200,100 L0,100 Z"/></svg>
+        </div>
+    </section>
+
+    <!-- SERVIÇOS -->
+    <section id="servicos" class="relative px-4 md:px-6 bg-[#0a0a0a] fade-in overflow-hidden">
+        <div class="plans-glow-1"></div>
+        <div class="plans-glow-2"></div>
+        <div class="plans-glow-center"></div>
+        <div class="container mx-auto py-12 md:py-20 relative z-10">
+            <div class="text-center mb-16">
+                <h2 class="text-5xl md:text-6xl font-montserrat font-black text-gold-premium mb-4" style="display:inline-block;">Nossos Planos</h2>
+                <p class="text-lg text-premium-medium max-w-2xl mx-auto" style="color:#9A9080;">Escolha a estratégia ideal para a sua evolução</p>
+            </div>
+            <!-- CONSULTORIA ONLINE -->
+            <div class="mb-20">
+                <div class="flex items-center gap-4 mb-10">
+                    <!-- Divisor vertical dourado via inline style -->
+                    <div style="height:40px; width:4px; background: linear-gradient(to bottom, #bf953f, #fcf6ba, #bf953f); border-radius:2px; flex-shrink:0;"></div>
+                    <h3 class="text-3xl font-montserrat font-black text-white uppercase tracking-wider">Consultoria Online</h3>
+                </div>
+                <div class="grid md:grid-cols-4 gap-6">
+                    <!-- Bronze -->
+                    <div class="card-wrapper group">
+                        <div class="card-premium flex flex-col justify-between">
+                            <div>
+                                <h4 class="text-xl font-bold mb-2 transition-colors" style="color:#9A9080;">Plano Bronze</h4>
+                                <div class="text-3xl font-black text-white mb-6">R$ 129,90</div>
+                                <ul class="text-sm space-y-3 mb-8" style="color:#9A9080;">
+                                    <li class="flex items-center gap-2"><span style="color:#BF953F;">✓</span> 1 planilha de treino</li>
+                                </ul>
+                            </div>
+                            <a href="https://wa.me/5583982088607?text=Olá Gabriel! Tenho interesse no Plano Bronze da Consultoria Online." class="w-full py-3 rounded-lg border text-center text-xs font-bold uppercase tracking-widest hover:bg-white hover:!text-black transition-all" style="border-color:rgba(255,255,255,0.1); color:#fff;">Selecionar</a>
+                        </div>
+                    </div>
+                    <!-- Prata -->
+                    <div class="card-wrapper group">
+                        <div class="card-premium flex flex-col justify-between">
+                            <div>
+                                <h4 class="text-xl font-bold mb-2 transition-colors" style="color:#9A9080;">Plano Prata</h4>
+                                <div class="text-3xl font-black text-white mb-6">R$ 249,90</div>
+                                <ul class="text-sm space-y-3 mb-8" style="color:#9A9080;">
+                                    <li class="flex items-center gap-2"><span style="color:#BF953F;">✓</span> 1 planilha de treino</li>
+                                    <li class="flex items-center gap-2"><span style="color:#BF953F;">✓</span> 1 consulta nutricional</li>
+                                </ul>
+                            </div>
+                            <a href="https://wa.me/5583982088607?text=Olá Gabriel! Tenho interesse no Plano Prata da Consultoria Online." class="w-full py-3 rounded-lg border text-center text-xs font-bold uppercase tracking-widest hover:bg-white hover:!text-black transition-all" style="border-color:rgba(255,255,255,0.1); color:#fff;">Selecionar</a>
+                        </div>
+                    </div>
+                    <!-- Ouro — destaque -->
+                    <div class="card-wrapper group">
+                        <div class="absolute -top-4 left-1/2 -translate-x-1/2 badge-gold text-[10px] font-black px-4 py-1.5 rounded-full uppercase tracking-widest shadow-lg z-30" style="background: linear-gradient(135deg, #BF953F 0%, #FCF6BA 50%, #BF953F 100%); color:#000; font-family:'Montserrat',sans-serif; white-space:nowrap;">Mais Vendido</div>
+                        <div class="card-premium card-featured flex flex-col justify-between">
+                            <div>
+                                <h4 class="text-xl font-bold mb-2 text-accent" style="background: linear-gradient(90deg,#bf953f,#fcf6ba,#bf953f); background-size:200% auto; -webkit-background-clip:text; -webkit-text-fill-color:transparent; background-clip:text; animation:shine-gold 5s linear infinite; display:inline-block;">Plano Ouro</h4>
+                                <div class="text-3xl font-black text-white mb-6">R$ 689,90</div>
+                                <ul class="text-sm space-y-3 mb-8" style="color:#9A9080;">
+                                    <li class="flex items-center gap-2"><span style="color:#BF953F;">✓</span> 3 planilhas de treino</li>
+                                    <li class="flex items-center gap-2"><span style="color:#BF953F;">✓</span> 3 consultas nutricionais</li>
+                                </ul>
+                            </div>
+                            <a href="https://wa.me/5583982088607?text=Olá Gabriel! Tenho interesse no Plano Ouro da Consultoria Online." class="btn-plano-ouro w-full py-3 rounded-lg text-center text-xs font-bold uppercase tracking-widest">Selecionar</a>
+                        </div>
+                    </div>
+                    <!-- Diamante -->
+                    <div class="card-wrapper group">
+                        <div class="card-premium flex flex-col justify-between">
+                            <div>
+                                <h4 class="text-xl font-bold mb-2 transition-colors" style="color:#9A9080;">Plano Diamante</h4>
+                                <div class="text-3xl font-black text-white mb-6">R$ 1.449,90</div>
+                                <ul class="text-sm space-y-3 mb-8" style="color:#9A9080;">
+                                    <li class="flex items-center gap-2"><span style="color:#BF953F;">✓</span> 6 planilhas de treino</li>
+                                    <li class="flex items-center gap-2"><span style="color:#BF953F;">✓</span> 6 consultas nutricionais</li>
+                                </ul>
+                            </div>
+                            <a href="https://wa.me/5583982088607?text=Olá Gabriel! Tenho interesse no Plano Diamante da Consultoria Online." class="w-full py-3 rounded-lg border text-center text-xs font-bold uppercase tracking-widest hover:bg-white hover:!text-black transition-all" style="border-color:rgba(255,255,255,0.1); color:#fff;">Selecionar</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PRESENCIAL -->
+            <div class="grid md:grid-cols-2 gap-10">
+                <!-- Basic -->
+                <div class="space-y-8">
+                    <div class="flex items-center gap-4">
+                        <div style="height:32px; width:4px; background:rgba(255,255,255,0.2); border-radius:2px;"></div>
+                        <h3 class="text-2xl font-montserrat font-black text-white uppercase tracking-wider">Presencial Basic</h3>
+                    </div>
+                    <div class="card-wrapper group">
+                        <div class="card-premium no-shine rounded-3xl p-8">
+                            <div class="grid grid-cols-2 gap-4 mb-8">
+                                <div class="p-4 rounded-xl" style="background:rgba(0,0,0,0.4); border:1px solid rgba(255,255,255,0.05);"><div class="text-[10px] uppercase mb-1" style="color:#9A9080;">2x / semana</div><div class="text-xl font-black text-white">R$ 499,90</div></div>
+                                <div class="p-4 rounded-xl" style="background:rgba(0,0,0,0.4); border:1px solid rgba(255,255,255,0.05);"><div class="text-[10px] uppercase mb-1" style="color:#9A9080;">3x / semana</div><div class="text-xl font-black text-white">R$ 599,90</div></div>
+                                <div class="p-4 rounded-xl" style="background:rgba(0,0,0,0.4); border:1px solid rgba(255,255,255,0.05);"><div class="text-[10px] uppercase mb-1" style="color:#9A9080;">4x / semana</div><div class="text-xl font-black text-white">R$ 699,90</div></div>
+                                <div class="p-4 rounded-xl" style="background:rgba(0,0,0,0.4); border:1px solid rgba(255,255,255,0.05);"><div class="text-[10px] uppercase mb-1" style="color:#9A9080;">5x / semana</div><div class="text-xl font-black text-white">R$ 799,90</div></div>
+                            </div>
+                            <ul class="space-y-3 mb-8">
+                                <li class="flex items-center gap-3 text-sm" style="color:#9A9080;"><span style="color:#4ade80;">✓</span> Avaliação postural</li>
+                                <li class="flex items-center gap-3 text-sm" style="color:#9A9080;"><span style="color:#4ade80;">✓</span> Treinos presenciais + App</li>
+                                <li class="flex items-center gap-3 text-sm" style="color:#9A9080;"><span style="color:#4ade80;">✓</span> Análises por vídeos</li>
+                                <li class="flex items-center gap-3 text-sm" style="color:#9A9080;"><span style="color:#4ade80;">✓</span> Suporte Whatsapp</li>
+                                <li class="flex items-center gap-3 text-sm" style="color:#9A9080;"><span style="color:#4ade80;">✓</span> Feedbacks</li>
+                                <li class="flex items-center gap-3 text-sm line-through" style="color:rgba(128,128,128,0.4);">Plano alimentar</li>
+                                <li class="flex items-center gap-3 text-sm line-through" style="color:rgba(128,128,128,0.4);">Avaliação física</li>
+                            </ul>
+                            <a href="https://wa.me/5583982088607?text=Olá Gabriel! Tenho interesse no Plano Presencial Basic." class="block w-full py-4 rounded-xl btn-outline-premium text-center text-sm font-bold uppercase tracking-widest hover:!text-white" style="color:#fff;">Consultar Disponibilidade</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Premium -->
+                <div class="space-y-8">
+                    <div class="flex items-center gap-4">
+                        <div style="height:32px; width:4px; background: linear-gradient(to bottom, #bf953f, #fcf6ba, #bf953f); border-radius:2px; flex-shrink:0;"></div>
+                        <h3 class="text-2xl font-montserrat font-black text-gold-premium uppercase tracking-wider" style="display:inline-block;">Presencial Premium</h3>
+                    </div>
+                    <div class="card-wrapper group">
+                        <div class="card-premium card-featured no-shine rounded-3xl p-8 relative">
+                            <div class="absolute top-0 right-0 text-[10px] font-black px-4 py-1 rounded-bl-xl uppercase z-30" style="background: linear-gradient(135deg, #BF953F, #FCF6BA, #BF953F); color:#000; font-family:'Montserrat',sans-serif;">Elite</div>
+                            <div class="grid grid-cols-2 gap-4 mb-8">
+                                <div class="p-4 rounded-xl" style="background:rgba(0,0,0,0.6); border:1px solid rgba(191,149,63,0.2);"><div class="text-[10px] uppercase mb-1" style="color:rgba(191,149,63,0.7);">2x / semana</div><div class="text-xl font-black text-white">R$ 699,90</div></div>
+                                <div class="p-4 rounded-xl" style="background:rgba(0,0,0,0.6); border:1px solid rgba(191,149,63,0.2);"><div class="text-[10px] uppercase mb-1" style="color:rgba(191,149,63,0.7);">3x / semana</div><div class="text-xl font-black text-white">R$ 799,90</div></div>
+                                <div class="p-4 rounded-xl" style="background:rgba(0,0,0,0.6); border:1px solid rgba(191,149,63,0.2);"><div class="text-[10px] uppercase mb-1" style="color:rgba(191,149,63,0.7);">4x / semana</div><div class="text-xl font-black text-white">R$ 899,90</div></div>
+                                <div class="p-4 rounded-xl" style="background:rgba(0,0,0,0.6); border:1px solid rgba(191,149,63,0.2);"><div class="text-[10px] uppercase mb-1" style="color:rgba(191,149,63,0.7);">5x / semana</div><div class="text-xl font-black text-white">R$ 999,90</div></div>
+                            </div>
+                            <ul class="space-y-3 mb-8">
+                                <li class="flex items-center gap-3 text-sm font-medium text-white"><span style="color:#BF953F;">✓</span> Avaliação postural</li>
+                                <li class="flex items-center gap-3 text-sm font-medium text-white"><span style="color:#BF953F;">✓</span> Treinos presenciais + App</li>
+                                <li class="flex items-center gap-3 text-sm font-medium text-white"><span style="color:#BF953F;">✓</span> Análise por vídeos</li>
+                                <li class="flex items-center gap-3 text-sm font-medium text-white"><span style="color:#BF953F;">✓</span> Suporte Whatsapp</li>
+                                <li class="flex items-center gap-3 text-sm font-medium text-white"><span style="color:#BF953F;">✓</span> Feedbacks a cada 15 dias</li>
+                                <li class="flex items-center gap-3 text-sm font-medium text-white"><span style="color:#BF953F;">✓</span> Plano alimentar</li>
+                                <li class="flex items-center gap-3 text-sm font-medium text-white"><span style="color:#BF953F;">✓</span> Avaliação física</li>
+                            </ul>
+                            <a href="https://wa.me/5583982088607?text=Olá Gabriel! Tenho interesse no Plano Presencial Premium." class="btn-plano-premium block w-full py-4 rounded-xl text-center text-sm font-bold uppercase tracking-widest">Garantir Vaga Premium</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ANTES E DEPOIS -->
+    <section class="relative px-4 md:px-6 bg-white text-black fade-in overflow-hidden">
+        <div class="grid-bg-overlay" id="grid-antes-depois"></div>
+        <div class="container mx-auto py-12 md:py-20 relative z-10">
+            <h2 class="text-4xl md:text-6xl font-montserrat font-black text-center mb-12">Transformações Reais</h2>
+            <div class="before-after-slider" style="max-width:500px;margin:0 auto;">
+                <img src="./assets/img/antes_card.jpg" alt="Antes" loading="lazy">
+                <div class="after-image" id="after-img">
+                    <img src="./assets/img/depois_card.jpg" alt="Depois" loading="lazy">
+                </div>
+                <div class="slider-handle" id="slider-handle"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="relative px-4 md:px-6 bg-black fade-in">
+        <div class="container mx-auto py-12 md:py-16">
+            <div class="mb-14 md:mb-20 text-center">
+                <h2 class="text-4xl md:text-6xl font-montserrat font-black text-accent" style="background: linear-gradient(90deg, #bf953f 0%, #fcf6ba 25%, #b38728 50%, #fcf6ba 75%, #bf953f 100%); background-size:200% auto; -webkit-background-clip:text; -webkit-text-fill-color:transparent; background-clip:text; animation:shine-gold 5s linear infinite; display:inline-block;">Perguntas Frequentes</h2>
+            </div>
+            <div id="faq-accordion">
+                <div class="acc-item is-open">
+                    <div class="acc-trigger"><span class="acc-index">01</span><span class="acc-title">Como funciona o treinamento personalizado?</span><svg class="acc-arrow" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg></div>
+                    <div class="acc-content"><p class="acc-body">Você receberá um programa customizado baseado em sua avaliação inicial, objetivos e disponibilidade. Acompanhamento contínuo garante ajustes conforme necessário para maximizar seus resultados em cada fase do treino.</p></div>
+                </div>
+                <div class="acc-item">
+                    <div class="acc-trigger"><span class="acc-index">02</span><span class="acc-title">Quanto tempo até ver resultados?</span><svg class="acc-arrow" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg></div>
+                    <div class="acc-content"><p class="acc-body">Os primeiros resultados aparecem em 4–6 semanas. Transformações significativas ocorrem entre 12–16 semanas com dedicação e consistência. Cada corpo responde de forma única, e o acompanhamento profissional acelera esse processo.</p></div>
+                </div>
+                <div class="acc-item">
+                    <div class="acc-trigger"><span class="acc-index">03</span><span class="acc-title">Preciso de experiência anterior?</span><svg class="acc-arrow" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg></div>
+                    <div class="acc-content"><p class="acc-body">Não! Trabalhamos com iniciantes e atletas avançados. Cada programa é adaptado ao seu nível atual de condicionamento. O que importa é o seu comprometimento, o resto a metodologia resolve.</p></div>
+                </div>
+                <div class="acc-item">
+                    <div class="acc-trigger"><span class="acc-index">04</span><span class="acc-title">O acompanhamento é presencial ou online?</span><svg class="acc-arrow" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg></div>
+                    <div class="acc-content"><p class="acc-body">Oferecemos as duas modalidades. O acompanhamento presencial acontece em Campina Grande - PB, enquanto o formato online atende todo o Brasil com a mesma qualidade e atenção, via app e videochamadas periódicas.</p></div>
+                </div>
+                <div class="acc-item">
+                    <div class="acc-trigger"><span class="acc-index">05</span><span class="acc-title">A consultoria nutricional está inclusa?</span><svg class="acc-arrow" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg></div>
+                    <div class="acc-content"><p class="acc-body">Depende do plano escolhido. A consultoria nutricional pode ser contratada separadamente ou em pacote com o treinamento personalizado. Entre em contato para conhecer as opções disponíveis.</p></div>
+                </div>
+                <div class="acc-item">
+                    <div class="acc-trigger"><span class="acc-index">06</span><span class="acc-title">Como faço para começar?</span><svg class="acc-arrow" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg></div>
+                    <div class="acc-content"><p class="acc-body">Simples: clique em "Agendar Consultoria", mande uma mensagem pelo WhatsApp e agendamos uma conversa sem compromisso. Vamos entender seus objetivos e montar o melhor plano pra você.</p></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FORMULÁRIO -->
+    <section id="pre-avaliacao" class="relative px-4 md:px-6 bg-black fade-in">
+        <div class="container mx-auto py-16 md:py-24">
+            <div class="max-w-4xl mx-auto rounded-[32px] p-8 md:p-16 relative overflow-hidden" style="background:rgba(255,255,255,0.05); border:1px solid rgba(255,255,255,0.1);">
+                <div class="absolute top-0 right-0 w-64 h-64 pointer-events-none" style="background:rgba(191,149,63,0.05); filter:blur(100px);"></div>
+                <div class="text-center mb-12">
+                    <h2 class="text-3xl md:text-5xl font-montserrat font-black mb-4" style="background: linear-gradient(90deg, #bf953f 0%, #fcf6ba 25%, #b38728 50%, #fcf6ba 75%, #bf953f 100%); background-size:200% auto; -webkit-background-clip:text; -webkit-text-fill-color:transparent; background-clip:text; animation:shine-gold 5s linear infinite; display:inline-block;">Pré-Avaliação de Elite</h2>
+                    <p class="text-lg" style="color:#9A9080;">Preencha os dados abaixo para que eu possa analisar seu perfil antes da nossa conversa.</p>
+                </div>
+                <form id="elite-form" class="grid md:grid-cols-2 gap-6">
+                    <div class="space-y-2 text-center">
+                        <label class="form-label block text-center">Nome Completo</label>
+                        <input type="text" id="form-name" class="form-input text-center" placeholder="Seu nome aqui" required>
+                    </div>
+                    <div class="space-y-2 text-center">
+                        <label class="form-label block text-center">Seu Objetivo Principal</label>
+                        <div class="custom-select-wrapper" id="select-goal">
+                            <div class="custom-select-trigger">Selecione um objetivo</div>
+                            <div class="custom-options">
+                                <div class="custom-option" data-value="Hipertrofia">Hipertrofia (Ganho de Massa)</div>
+                                <div class="custom-option" data-value="Definição">Definição Muscular</div>
+                                <div class="custom-option" data-value="Emagrecimento">Emagrecimento</div>
+                                <div class="custom-option" data-value="Performance">Performance Atlética</div>
+                            </div>
+                            <input type="hidden" id="form-goal" required>
+                        </div>
+                    </div>
+                    <div class="space-y-2 text-center">
+                        <label class="form-label block text-center">Nível de Experiência</label>
+                        <div class="custom-select-wrapper" id="select-exp">
+                            <div class="custom-select-trigger">Selecione seu nível</div>
+                            <div class="custom-options">
+                                <div class="custom-option" data-value="Iniciante">Iniciante (0-6 meses)</div>
+                                <div class="custom-option" data-value="Intermediário">Intermediário (6 meses - 2 anos)</div>
+                                <div class="custom-option" data-value="Avançado">Avançado (Mais de 2 anos)</div>
+                            </div>
+                            <input type="hidden" id="form-exp" required>
+                        </div>
+                    </div>
+                    <div class="space-y-2 text-center">
+                        <label class="form-label block text-center">Treina em qual cidade?</label>
+                        <input type="text" id="form-city" class="form-input text-center" placeholder="Campina Grande - PB" required>
+                    </div>
+                    <div class="md:col-span-2 pt-6">
+                        <button type="submit" class="btn-cta w-full text-lg font-bold py-5 rounded-xl uppercase">AGENDAR CONSULTORIA</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-black border-t py-10 px-4 md:px-6" style="border-color:rgba(255,255,255,0.1); color:#9A9080;">
+        <div class="container mx-auto flex flex-col md:flex-row items-center justify-between gap-8">
+            <div class="flex-shrink-0">
+                <img src="./assets/img/ga_logo.png" alt="logo footer" class="h-16 w-auto opacity-90 hover:opacity-100 transition-opacity">
+            </div>
+            <div class="order-3 md:order-2">
+                <p class="text-sm text-center" style="color:#808080;">© 2026 Gabriel Augusto Personal. Todos os direitos reservados.</p>
+            </div>
+            <div class="flex items-center gap-6 order-2 md:order-3">
+                <a href="mailto:contato@gapersonal.com.br" aria-label="Enviar e-mail" class="footer-icon transition-colors duration-300" style="color:#9A9080;">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M2 7l10 7 10-7"/></svg>
+                </a>
+                <a href="https://instagram.com/Gabriel.augusto.personal" target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="footer-icon transition-colors duration-300" style="color:#9A9080;">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="./index.js"></script>
+    
+</body>
+</html>
